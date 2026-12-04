@@ -630,3 +630,172 @@ section {
     }
 
 }
+
+
+/* ========================================
+   18. WORDPRESS NEWS ARCHIVE
+======================================== */
+
+/* News section */
+
+.news-list {
+    display: block;
+    width: 100%;
+}
+
+/* Section heading */
+
+.news-list-heading {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* News grid */
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    align-items: stretch;
+}
+
+/* News card */
+
+.news-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+    background-color: var(--color-white);
+    border-radius: 6px;
+}
+
+/* News image */
+
+.news-card-image {
+    display: block;
+    overflow: hidden;
+}
+
+.news-card-image img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.news-card-image:hover img {
+    transform: scale(1.04);
+}
+
+/* News card content */
+
+.news-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.5rem;
+}
+
+/* Date */
+
+.news-card time {
+    display: block;
+    margin: 0 0 0.75rem;
+    color: var(--color-accent);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* Title */
+
+.news-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.news-card h3 a {
+    color: var(--color-primary);
+    transition: color 0.2s ease;
+}
+
+.news-card h3 a:hover {
+    color: var(--color-accent);
+}
+
+/* Excerpt */
+
+.news-excerpt {
+    margin-bottom: 1.5rem;
+}
+
+.news-excerpt p {
+    margin: 0;
+    color: var(--color-text);
+}
+
+/* Read more link */
+
+.news-read-more {
+    align-self: flex-start;
+    margin-top: auto;
+    color: var(--color-primary);
+    font-weight: 700;
+    border-bottom: 2px solid var(--color-accent);
+    transition: color 0.2s ease;
+}
+
+.news-read-more:hover {
+    color: var(--color-accent);
+}
+
+/* Pagination */
+
+.news-pagination {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.news-pagination .nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.news-pagination a {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.news-pagination a:hover {
+    color: var(--color-accent);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card-image img {
+        height: 220px;
+    }
+
+    .news-list-heading {
+        font-size: 1.6rem;
+    }
+
+}

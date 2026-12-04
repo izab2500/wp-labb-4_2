@@ -35,13 +35,16 @@
             <span></span>
         </button>
 
-        <ul id="primary-menu">
-            <li><a href="<?php echo esc_url(home_url('/')); ?>">Hem</a></li>
-            <li><a href="<?php echo esc_url(home_url('/om-oss/')); ?>">Om oss</a></li>
-            <li><a href="<?php echo esc_url(home_url('/tjanster/')); ?>">Tjänster</a></li>
-            <li><a href="<?php echo esc_url(home_url('/nyheter/')); ?>">Nyheter</a></li>
-            <li><a href="<?php echo esc_url(home_url('/kontakt/')); ?>">Kontakt</a></li>
-        </ul>
+        <?php
+        wp_nav_menu(
+            array(
+                'theme_location' => 'primary',
+                'container'      => false,
+                'menu_id'        => 'primary-menu',
+                'fallback_cb'    => false,
+            )
+        );
+        ?>
 
     </nav>
 
