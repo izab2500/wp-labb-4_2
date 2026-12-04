@@ -417,6 +417,23 @@ section {
     border: 0;
 }
 
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+/* Let headings and introductory text use the full width */
+.services > :not(.service-card) {
+    grid-column: 1 / -1;
+}
+
+.service-card {
+    min-width: 0;
+    padding: 2rem;
+    background-color: var(--color-white);
+    border-radius: 6px;
+}
 
 /* ========================================
    13. NEWS PAGE
@@ -1101,4 +1118,9 @@ section {
     .contact-information {
         margin-bottom: 1rem;
     }
+}
+
+/* Spacing before footer on services page */
+.services-cta {
+    margin-bottom: 3rem;
 }
