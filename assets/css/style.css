@@ -1124,3 +1124,34 @@ section {
 .services-cta {
     margin-bottom: 3rem;
 }
+
+/* ========================================
+   AI DOCUMENTATION PAGE
+======================================== */
+
+.ai-documentation {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.ai-documentation h2 {
+    margin-bottom: 1.25rem;
+    color: var(--color-primary);
+    font-size: 1.75rem;
+}
+
+.ai-documentation p {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.ai-documentation ul {
+    margin: 0 0 2rem 1.5rem;
+    padding-left: 1rem;
+}
+
+.ai-documentation li {
+    margin-bottom: 0.75rem;
+    line-height: 1.7;
+}
