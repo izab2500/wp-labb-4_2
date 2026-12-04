@@ -943,3 +943,132 @@ section {
         align-items: flex-start;
     }
 }
+
+
+/* ========================================
+   20. FORMINATOR CONTACT FORM
+======================================== */
+
+/* Form layout */
+.contact-form .forminator-ui {
+    width: 100%;
+    max-width: 700px;
+}
+
+.contact-form .forminator-row {
+    margin-bottom: 1.25rem !important;
+}
+
+.contact-form .forminator-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Labels */
+.contact-form .forminator-label {
+    color: var(--color-primary) !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+}
+
+/* Input fields */
+.contact-form .forminator-input,
+.contact-form .forminator-textarea {
+    width: 100% !important;
+    padding: 0.9rem !important;
+    border: 1px solid #CCCCCC !important;
+    border-radius: 4px !important;
+    background-color: var(--color-white) !important;
+    color: var(--color-text) !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 1rem !important;
+    box-shadow: none !important;
+}
+
+/* Textarea */
+.contact-form .forminator-textarea {
+    min-height: 180px !important;
+    resize: vertical;
+}
+
+/* Focus */
+.contact-form .forminator-input:focus,
+.contact-form .forminator-textarea:focus {
+    outline: 2px solid var(--color-accent) !important;
+    outline-offset: 2px;
+    border-color: var(--color-accent) !important;
+}
+
+/* Submit button */
+.contact-form .forminator-button-submit {
+    padding: 0.9rem 2rem !important;
+    border: none !important;
+    border-radius: 4px !important;
+    background-color: var(--color-accent) !important;
+    color: var(--color-primary) !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    cursor: pointer;
+    box-shadow: none !important;
+    transition: background-color 0.2s ease;
+}
+
+.contact-form .forminator-button-submit:hover {
+    background-color: var(--color-gold) !important;
+}
+
+/* Validation messages */
+.contact-form .forminator-error-message {
+    color: #B42318 !important;
+    font-size: 0.9rem !important;
+}
+
+.contact-form .forminator-response-message {
+    margin-top: 1rem;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .contact-form .forminator-ui {
+        width: 100%;
+    }
+
+    .contact-form .forminator-button-submit {
+        width: 100%;
+    }
+}
+
+
+/* ========================================
+   21. CONTACT PAGE SPACING
+======================================== */
+
+/* Reduce distance between contact information and form */
+.contact-information {
+    margin-bottom: 0px;
+}
+
+/* Space below section headings */
+.contact-information h2,
+.contact-form-section h2 {
+    margin-bottom: 2rem;
+}
+
+/* Keep form closer to contact information */
+.contact-form-section {
+    margin-top: 0;
+}
+
+/* Mobile spacing */
+@media (max-width: 600px) {
+    .contact-information h2,
+    .contact-form-section h2 {
+        margin-bottom: 1.5rem;
+    }
+
+    .contact-information {
+        margin-bottom: 1rem;
+    }
+}
