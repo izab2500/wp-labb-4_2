@@ -799,3 +799,82 @@ section {
     }
 
 }
+
+
+/* ========================================
+   19. SINGLE NEWS POST
+======================================== */
+
+.single-news {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 0 4rem;
+}
+
+/* Back link */
+.single-news-back {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: var(--color-primary);
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.single-news-back:hover {
+    color: var(--color-accent);
+}
+
+/* Header */
+.single-news-header time {
+    display: block;
+    margin-bottom: 1rem;
+    color: var(--color-accent);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.single-news-header h1 {
+    margin-bottom: 2rem;
+    color: var(--color-primary);
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+/* Featured image */
+.single-news-image {
+    margin-bottom: 2rem;
+}
+
+.single-news-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Article content */
+.single-news-content {
+    color: var(--color-text);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.single-news-content p {
+    margin-bottom: 1.5rem;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .single-news {
+        padding: 1.5rem 0 3rem;
+    }
+
+    .single-news-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .single-news-content {
+        font-size: 1rem;
+    }
+}
