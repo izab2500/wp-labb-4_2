@@ -1156,3 +1156,34 @@ section {
     margin-bottom: 0.75rem;
     line-height: 1.7;
 }
+
+/* Services CTA button */
+
+.services-cta .wp-block-buttons {
+    display: flex;
+    justify-content: center !important;
+}
+
+.services-cta .wp-block-button__link {
+    background-color: var(--color-accent) !important;
+    color: var(--color-primary) !important;
+}
+
+.services-cta .wp-block-button__link:hover {
+    background-color: var(--color-gold) !important;
+    color: var(--color-primary) !important;
+}
+
+/* Home page buttons */
+
+.hero .wp-block-button__link,
+.home-services .wp-block-button__link {
+    background-color: var(--color-accent) !important;
+    color: var(--color-primary) !important;
+}
+
+.hero .wp-block-button__link:hover,
+.home-services .wp-block-button__link:hover {
+    background-color: var(--color-gold) !important;
+    color: var(--color-primary) !important;
+}
