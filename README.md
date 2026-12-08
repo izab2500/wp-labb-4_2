@@ -90,13 +90,13 @@ Yoast SEO är installerat för att möjliggöra administration av webbplatsens s
 
 ### Besöksstatistik
 
-Independent Analytics är installerat för att samla in och visa statistik om webbplatsens besökare.
+Koko Analytics är installerat för att samla in och visa statistik om webbplatsens besökare.
 
 ## Installerade tillägg
 
 - **Forminator** – kontaktformulär.
 - **Yoast SEO** – sökmotoroptimering.
-- **Independent Analytics** – besöksstatistik.
+- **Koko Analytics** – besöksstatistik.
 
 ## Responsiv design
 
@@ -115,4 +115,4 @@ Projektets källkod för det egenutvecklade temat versionshanteras med Git och G
 
 ## Publicerad webbplats
 
-(IRONFORM)[URL]
+(IRONFORM)[https://studenter.miun.se/~ziba2500/writeable/ironform/]
